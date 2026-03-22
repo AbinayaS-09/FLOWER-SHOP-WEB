@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blurose Flower Shop - Product Selection</title>
+    <!-- Add your CSS styles here -->
+
+    <style>
+        .center {
+            display: block;
+          
+        }
+
+        .product-selection {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .product {
+            display: inline-block;
+            text-align: center;
+            margin: 0 10px;
+        }
+
+        .product img {
+            width: 200px;
+            height: 200px;
+            /* Adjust image width as needed */
+        }
+
+        .product-info {
+            margin-top: 10px;
+        }
+    </style>
+
+    <style>
+        .navbar {
+            padding: 2% 6%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            width: 250px;
+            cursor: pointer;
+        }
+
+        .navbar ul li {
+            list-style: none;
+            display: inline-block;
+            margin: 0 20px;
+            position: relative;
+        }
+
+        .navbar ul li a {
+            text-decoration: none;
+            color: black;
+            font-size: 13px;
+        }
+
+        .navbar ul li::after {
+            content: '';
+            height: 3px;
+            width: 0;
+            background: #009688;
+            position: absolute;
+            left: 0;
+            bottom: -10px;
+            transition: 0.5s;
+        }
+
+        .navbar ul li:hover::after {
+            width: 100%;
+        }
+
+        .container1 {
+            width: 100%;
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            color: black;
+        }
+
+        .container1 h1 {
+            font-size: 25px;
+            margin-top: 80px;
+            color: aquamarine;
+            text-align: center;
+        }
+
+        .container1 p {
+            margin: 20px auto;
+            text-align: center;
+            font-weight: 100;
+            line-height: 25px;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 20px;
+        }
+    </style>
+
+    <style>
+        .cart-symbol {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            font-size: 24px;
+            cursor: pointer;
+        }
+    </style>
+      <style>
+        /* CSS styles for footer */
+      footer {
+      background-color: #333;
+      color: #fff;
+      padding: 30px 0;
+      }
+      
+      .container {
+        width: auto;
+      max-width: 1200px;
+      text-align: center;
+      margin: 0 auto;
+      }
+      
+      .footer-content {
+      display: flex;
+      text-align: center;
+      justify-content: space-between;
+      }
+      .a {
+  text-decoration: none;
+  font-size: 50px;
+  color: black;
+  text-align: center;
+}
+      .contact-info, .footer-links {
+      flex: 1;
+      }
+      
+      .contact-info h3, .footer-links h3 {
+      margin-bottom: 10px;
+      text-align: center;
+      }
+      
+      .footer-links ul {
+      padding: 0;
+      list-style-type: none;
+      }
+      
+      .footer-links ul li {
+      margin-bottom: 5px;
+      }
+      
+      .footer-links ul li a {
+      color: #fff;
+      text-decoration: none;
+      }
+      
+      .footer-links ul li a:hover {
+      text-decoration: underline;
+      }
+      
+      .copyright {
+      text-align: center;
+      margin-top: 20px;
+      }
+      </style>
+            <style>
+                /* Add CSS styling here */
+                .review {
+                    display: flex;
+                    align-items: center;
+                    margin-bottom: 30px;
+                }
+                .review img {
+                    width: 100px;
+                    height: 100px;
+                    border-radius: 50%;
+                    margin-right: 20px;
+                }
+                .review-info {
+                    flex: 1;
+                }
+                .rating {
+                    color: gold;
+                    font-weight: bold;
+                }
+                .up-arrow {
+                    position: fixed;
+                    bottom: 20px;
+                    right: 20px;
+                    font-size: 30px;
+                    cursor: pointer;
+                }
+            </style>
+            <style>
+                .add-to-cart-button {
+            border: 2px solid #ff7f50;
+            background-color: transparent;
+            color: blueviolet;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.3s, color 0.3s;
+            margin-top: 10px; /* Adjust margin as needed */
+    border-radius: 50px;
+            
+        }
+        .add-to-cart-button:hover {
+            background-color: #ff7f50;
+            color: #fff;
+        }
+            </style>
+</head>
+<body>
+<div class="navbar">
+    <a href="index.html">
+        <img src="img/logo.png" class="logo">
+    </a>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="service.html">Service</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="review.html">Review</a></li>
+    </ul>
+</div>
+
+<div class="product-selection">
+    <!-- Product 1 -->
+    <div class="product">
+        <img src="img/redrose.jpg" class="product-image" alt="Product 1">
+        <div class="product-info">
+            <p class="product-name">Basic</p>
+            <p class="product-price">$1000</p>
+        </div>
+        <button onclick="addToCart('Basic', 1000, 'img/redrose.jpg')" class="add-to-cart-button">Add to Cart</button>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="product">
+        <img src="img/redchoc.jpg" class="product-image" alt="Product 2">
+        <div class="product-info">
+            <p class="product-name">With Chocalate</p>
+            <p class="product-price">$1500</p>
+        </div>
+        <button onclick="addToCart('With Chocalate', 1500, 'img/redchoc.jpg')" class="add-to-cart-button">Add to Cart</button>
+    </div>
+    <div class="product">
+        <img src="img/redcake.jpg" class="product-image" alt="Product 2">
+        <div class="product-info">
+            <p class="product-name">With Cake</p>
+            <p class="product-price">$2000</p>
+        </div>
+        <button onclick="addToCart('With Cake', 2000, 'img/redcake.jpg')" class="add-to-cart-button">Add to Cart</button>
+    </div>
+    <div class="product">
+      <img src="img/redteddy.jpg" class="product-image" alt="Product 2">
+      <div class="product-info">
+          <p class="product-name">With Teddy</p>
+          <p class="product-price">$2500</p>
+      </div>
+      <button onclick="addToCart('With Teddy', 2500, 'img/redteddy.jpg')" class="add-to-cart-button">Add to Cart</button>
+  </div>
+    <!-- Add more product options here -->
+</div>
+<h1 style="text-align: center;">Similar Products</h1>
+<div class="product-selection">
+    <!-- Product 1 -->
+    <div class="product">
+        <img src="img/img1.jpg" class="product-image" alt="Product 1">
+        <div class="product-info">
+            <p class="product-name">Teddy</p>
+            <p class="product-price">$800</p>
+        </div>
+        <button onclick="addToCart('Teddy', 800, 'img/img1.jpg')" class="add-to-cart-button">Add to Cart</button>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="product">
+        <img src="img/img12.jpg" class="product-image" alt="Product 2">
+        <div class="product-info">
+            <p class="product-name">LOve 4ever</p>
+            <p class="product-price">$500</p>
+        </div>
+        <button onclick="addToCart('Love 4ever', 500, 'img/img12.jpg')" class="add-to-cart-button">Add to Cart</button>
+    </div>
+    <div class="product">
+        <img src="img/img13.jpg" class="product-image" alt="Product 2">
+        <div class="product-info">
+            <p class="product-name">Anniversary Greetin</p>
+            <p class="product-price">$600</p>
+        </div>
+        <button onclick="addToCart('Anniversary Greeting', 600, 'img/img13.jpg')" class="add-to-cart-button">Add to Cart</button>
+    </div>
+    <div class="product">
+        <img src="img/img14.jpg" class="product-image" alt="Product 2">
+        <div class="product-info">
+            <p class="product-name">Love Greeting</p>
+            <p class="product-price">$200</p>
+        </div>
+        <button onclick="addToCart('Love Greeting', 200, 'img/img14.jpg')" class="add-to-cart-button">Add to Cart</button>
+    </div>
+    <div class="product">
+        <img src="img/img6.jpg" class="product-image" alt="Product 2">
+        <div class="product-info">
+            <p class="product-name">Birthday Greeting</p>
+            <p class="product-price">$200</p>
+        </div>
+        <button onclick="addToCart('Birthday Greeting', 200, 'img/img6.jpg')" class="add-to-cart-button">Add to Cart</button>
+    </div>
+   
+    <!-- Add more product options here -->
+</div>
+<div class="cart-symbol" onclick="goToCart()">🛒 <span id="cartItemCount">0</span></div>
+
+<!-- Add your JavaScript code here -->
+<script>
+    // Function to add item to cart
+    function addToCart(productName, price, imageUrl) {
+        let cartItems = JSON.parse(localStorage.getItem('cartItems')) || [];
+        let existingItem = cartItems.find(item => item.productName === productName);
+
+        if (existingItem) {
+            existingItem.quantity++;
+        } else {
+            cartItems.push({
+                productName: productName,
+                price: price,
+                imageUrl: imageUrl,
+                quantity: 1
+            });
+        }
+
+        localStorage.setItem('cartItems', JSON.stringify(cartItems));
+        updateCartItemCount(); // Update cart item count when item is added to cart
+    }
+
+    // Function to navigate to the cart page
+    function goToCart() {
+        window.location.href = 'cart.html';
+    }
+
+    // Function to update cart item count
+    function updateCartItemCount() {
+        let cartItems = JSON.parse(localStorage.getItem('cartItems')) || [];
+        let itemCountSpan = document.getElementById('cartItemCount');
+        let itemCount = 0;
+        cartItems.forEach(item => {
+            itemCount += item.quantity;
+        });
+        itemCountSpan.textContent = itemCount;
+    }
+</script>
+<br>
+<br>
+<footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="contact-info">
+          <h3 >Contact Us</h3>
+         <p>🏢Shop Add:N0-9,Rich street,KK nagar,Chennai-600 078. <br><br>
+  Land mark:Near famous Tata udupi hotel;<br><br>
+  📞Toll-free-No:3245 5673 8799;<br><br.
+  📱Phone no:9156436 89865; <br><br>
+  📨Email:akflowershop@gmail.com;<br><br>
+  Instagram id:@akflowershop;</p>
+         
+        </div>
+        <br>
+        <br>
+        </div>
+
+        <div class="app-download">
+          <h3>Download Our App</h3>
+
+          <div class="app-buttons">
+            <a href="#" class="google-play"><img src="img/googleplay.jpg" width="150px" alt="Google Play"></a>
+            <a href="#" class="app-store"><img src="img/appstore.jpg" width="150px"  alt="App Store"></a>
+          </div>
+        </div>
+      </div>
+      <p style="text-align: center;color: rgb(30, 128, 0);">"A flower cannot blossom without sunshine,<br> 
+        and man cannot live without love."
+        </p>
+      <hr style="color: blanchedalmond;">
+      <div class="copyright">
+        <p>All rights reserved.&copy;2024 copy right issue.Designed by S Abinaya </p>
+
+           <p><a href="https://shanthiitsolution.com/">Internship@ShanthiItSolutions</a></p>        </div>
+           
+        
+         </div>
+       </div>
+       <br>
+    
+  </footer>    
+      <a href="#" class="up-arrow">&#8593;</a>
+
+  <script>
+      // Smooth scrolling function for the up arrow
+      document.querySelector('.up-arrow').addEventListener('click', function(e) {
+          e.preventDefault();
+          window.scrollTo({
+              top: 0,
+              behavior: 'smooth'
+          });
+      });
+  </script>
+</body>
+</html>

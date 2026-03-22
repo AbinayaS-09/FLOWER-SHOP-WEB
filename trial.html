@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ak Flower Shop</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+  .header{
+width: 100%;
+height: 100vh;
+background-image: url(img/abiabi.jpg);
+background-size: cover;
+background-position: center;
+transition: background-image 2s ease-in-out;
+}
+  .navbar {
+      padding: 2% 6%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+  }
+
+  .logo {
+      width: 250px;
+      cursor: pointer;
+  }
+
+  .navbar ul li {
+      list-style: none;
+      display: inline-block;
+      margin: 0 20px;
+      position: relative;
+  }
+
+  .navbar ul li a {
+      text-decoration: none;
+      color: white;
+      font-size: 13px;
+  }
+
+  .navbar ul li::after {
+      content: '';
+      height: 3px;
+      width: 0;
+      background: #009688;
+      position: absolute;
+      left: 0;
+      bottom: -10px;
+      transition: 0.5s;
+  }
+
+  .navbar ul li:hover::after {
+      width: 100%;
+  }
+
+  .container1 {
+      width: 100%;
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      color: white;
+  }
+
+  .container1 h1 {
+      font-size: 25px;
+      margin-top: 80px;
+      color: aquamarine;
+      text-align: center;
+  }
+
+  .container1 p {
+      margin: 20px auto;
+      text-align: center;
+      font-weight: 100;
+      line-height: 25px;
+      font-family: 'Times New Roman', Times, serif;
+      font-size: 20px;
+  }
+</style>
+<style>
+  /* CSS styles for footer */
+footer {
+background-color: #333;
+color: #fff;
+}
+
+.container {
+max-width: 1200px;
+text-align: center;  
+
+
+margin: 0 auto;
+}
+
+.footer-content {
+display: center;
+text-align: center;  
+justify-content: space-between;
+}
+
+.contact-info, .footer-links {
+flex: 1;
+}
+.a {
+  text-decoration: none;
+  font-size: 50px;
+  color: black;
+  text-align: center;
+}
+.contact-info h3, .footer-links h3 {
+margin-bottom: 10px;
+text-align: center;
+}
+
+.footer-links ul {
+padding: 0;
+list-style-type: none;
+
+}
+
+.footer-links ul li {
+margin-bottom: 5px;
+
+}
+
+.footer-links ul li a {
+color: #fff;
+text-decoration: none;
+}
+
+.footer-links ul li a:hover {
+text-decoration: underline;
+}
+
+.copyright {
+text-align: center;
+margin-top: 20px;
+}
+</style>
+<style>
+  .center{
+   display: block;
+   margin-left: auto;
+   margin-right: auto;
+ }
+
+ .image-row {
+         display: flex;
+          justify-content: center;
+         margin-top: 20px;
+ }
+
+.image-row img {
+   width: 200px; 
+   height: 200px;/* Adjust image width as needed */
+      margin: 0 10px; /* Adjust spacing between images */
+}
+</style>
+
+<style>
+  /* Add CSS styling here */
+  .review {
+      display: flex;
+      align-items: center;
+      margin-bottom: 30px;
+  }
+  .review img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      margin-right: 20px;
+  }
+  .review-info {
+      flex: 1;
+  }
+  .rating {
+      color: gold;
+      font-weight: bold;
+  }
+  .up-arrow {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      font-size: 30px;
+      cursor: pointer;
+  }
+</style>
+    
+<title>HOME</title>
+
+</head>
+<body>
+
+<div class="header">
+  <div class="navbar">
+        <a href="index.html">
+        <img src="img/logo.png" class="logo">
+        </a>
+      
+    <ul>
+  
+        <li><a href="index.html" >Home</a></li>
+        <li><a href="service.html" >Service</a></li>
+        <li><a href="about.html">About</a></li>
+
+        <li><a href="review.html">Review</a></li>
+    </ul>
+    
+    </div>
+
+<div class="container1">
+<h1><b> Celebrate Life  With Flowers </b></h1>
+<p class="full-width"> Welcome to our blooming flower shop! 🌸 
+    Explore our vibrant collection of fresh flowers, handcrafted 
+    arrangements,and thoughtful bouquets. From  birthdays to weddings, 
+    our blooms add a touch of beauty to every occasion. Browse our 
+    online catalog, place orders with ease, and let the language of
+    flowers speak your sentiments. Experience the joy of gifting with our flower shop 
+    where every petal tells a story.</p>
+
+
+</div>
+</div>
+<h2 style="text-align: center;">AK Flower Shop Online Flower Delivery</h2>
+<h2 style="text-align: center;">SPECIAL EVENTS</h2>
+ <div class="image-row">
+        <div class="online Flower Shop">
+          <img src="img/flow vase.jpg" width="200px" height="200px" class="center">
+          <div class="container">
+            <h2><b>Flower in vase</b></h2>
+            <p><del>price:$595</del></p>  
+            <p><b>Price:390</b></p> 
+            <h3>Star Rating</h3>
+            
+        <span class="fa fa-star checked"></span>
+        <span class="fa fa-star checked"></span>
+        <span class="fa fa-star checked"></span>
+        <span class="fa fa-star checked"></span>
+        <span class="fa fa-star checked"></span>
+          </div>
+        </div>
+      
+           
+        <div class="online Flower Shop">
+          <img src="img/birtday.jpg" width="200px" height="200px" class="center">
+          <div class="container">
+            <h2><b>Birthday</b></h2> 
+            <p><del>Price:$695</del></p> 
+            <p><b>Price:449</b></p> 
+            <h3>Star Rating</h3>
+          
+            <span class="fa fa-star checked"></span>
+            <span class="fa fa-star checked"></span>
+            <span class="fa fa-star checked"></span>
+            <span class="fa fa-star  checked"></span>
+            <span class="fa fa-star checked"></span>
+             
+          </div>
+        </div>
+ </div>
+ <div class="image-row">
+        <div class="online Flower Shop">
+          <img src="img/anniversary.jpg" width="200px" height="200px" class="center">
+          <div class="container">
+            <h2><b>Anniversary</b></h2> 
+            <p><del>Price:$725</del></p> 
+            <p><b>Price:590</b></p> 
+            <h3>Star Rating</h3>
+            <span class="fa fa-star checked"></span>
+            <span class="fa fa-star checked"></span>
+            <span class="fa fa-star checked"></span>
+            <span class="fa fa-star checked"></span>
+            <span class="fa fa-star checked"></span>
+            </div>
+          </div>
+        
+       
+        
+        <div class="online Flower Shop">
+          <img src="img/loveaff.jpg" width="200px" height="200px" class="center">
+          <div class="container">
+            <h2><b>Love & Affection</b></h2> 
+            <p><del>Price:$895</del></p> 
+            <p><b>Price:500</b></p>
+            <h3>Star Rating</h3>
+        <span class="fa fa-star checked"></span>
+        <span class="fa fa-star checked"></span>
+        <span class="fa fa-star checked"></span>
+        <span class="fa fa-star checked"></span>
+        <span class="fa fa-star checked"></span>
+          </div>
+        </div>
+        </div>  
+        <div class="image-row">   
+        <div class="online Flower Shop">
+          <img src="img/floebox.jpg" width="200px" height="200px" class="center">
+          <div class="container">
+            <h2><b>Flower Box</b></h2> 
+            <p><del>Price:$785</del></p> 
+            <p><b>Price:$545</b></p> 
+            <h3>Star Rating</h3>
+        <span class="fa fa-star checked"></span>
+        <span class="fa fa-star checked"></span>
+        <span class="fa fa-star checked"></span>
+        <span class="fa fa-star checked"></span>
+        <span class="fa fa-star checked"></span>
+          </div>
+        </div>
+        
+           
+        <div class="online Flower Shop">
+          <img src="img/floboq.jpg" width="200px" height="200px" class="center">
+          <div class="container">
+            <h2><b>Flower Wraper</b></h2> 
+            <p><del>Price:$895</del></p> 
+            <p><b>Price:$545</b></p> 
+            <h3>Star Rating</h3>
+        <span class="fa fa-star checked"></span>
+        <span class="fa fa-star checked"></span>
+        <span class="fa fa-star checked"></span>
+        <span class="fa fa-star checked"></span>
+        <span class="fa fa-star "></span>
+          </div>
+        </div>
+       
+           
+    </div>
+    <h2 style="text-align: center;">SPECIAL FLOWERS FROM NATIVE COUNTRIES</h2>
+    <div class="image-row">
+      <div class="online Flower Shop">
+        <img src="img/SP1.jpg" width="200px" height="200px" class="center">
+        <div class="container">
+          <h2><b>Plum From <br>China</b></h2>
+    
+ 
+          <h3>Star Rating</h3>
+          
+      <span class="fa fa-star checked"></span>
+      <span class="fa fa-star checked"></span>
+      <span class="fa fa-star checked"></span>
+      <span class="fa fa-star checked"></span>
+      <span class="fa fa-star checked"></span>
+        </div>
+      </div>
+      <div class="online Flower Shop">
+        <img src="img/SP2.jpg" width="200px" height="200px" class="center">
+        <div class="container">
+          <h2><b>Tulip From Asia </b></h2>
+          
+          <h3>Star Rating</h3>
+          
+      <span class="fa fa-star checked"></span>
+      <span class="fa fa-star checked"></span>
+      <span class="fa fa-star checked"></span>
+      <span class="fa fa-star checked"></span>
+      <span class="fa fa-star"></span>
+        </div>
+      </div>
+      <div class="online Flower Shop">
+        <img src="img/SP3.jpg" width="200px" height="200px" class="center">
+        <div class="container">
+          <h2><b>Sakura from Japan</b></h2>
+        
+          <h3>Star Rating</h3>
+          
+      <span class="fa fa-star checked"></span>
+      <span class="fa fa-star checked"></span>
+      <span class="fa fa-star checked"></span>
+      <span class="fa fa-star checked"></span>
+      <span class="fa fa-star"></span>
+        </div>
+      </div>
+    </div>
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="contact-info">
+            <h3>Contact Us</h3>
+           <p>🏢Shop Add:N0-9,Rich street,KK nagar,Chennai-600 078. <br><br>
+    Land mark:Near famous Tata udupi hotel;<br><br>
+    📞Toll-free-No:3245 5673 8799;<br><br.
+    📱Phone no:9156436 89865; <br><br>
+    📨Email:akflowershop@gmail.com;<br><br>
+    Instagram id:@akflowershop;</p>
+           
+          </div>
+        
+          </div>
+          <div class="app-download">
+            <h3>Download Our App</h3>
+            <div class="app-buttons">
+              <a href="#" class="google-play"><img src="img/googleplay.jpg" width="150px" alt="Google Play"></a>
+              <a href="#" class="app-store"><img src="img/appstore.jpg" width="150px"  alt="App Store"></a>
+            </div>
+          </div>
+        </div>
+        <p style="text-align: center;color: rgb(30, 128, 0);">"A flower cannot blossom without sunshine,<br> 
+          and man cannot live without love."
+          </p>
+        <hr style="color: blanchedalmond;">
+        <div class="copyright">
+          <p>All rights reserved.&copy;2024 copy right issue.Designed by S Abinaya</p>
+          <p><a href="https://shanthiitsolution.com/">Internship@ShanthiItSolutions</a></p> 
+      
+          <h3>Follow Us</h3>
+          <div style="margin: 0px 0;">
+        
+            <a href="#"><i class="fa fa-dribbble"></i></a> 
+            <a href="#"><i class="fa fa-twitter"></i></a>  
+            <a href="#"><i class="fa fa-linkedin"></i></a>  
+            <a href="#"><i class="fa fa-facebook"></i></a> 
+          </div>
+        </div>
+      </div>
+      <br>
+    </footer>  
+       
+    <a href="#" class="up-arrow">&#8593;</a>
+
+    <script>
+        // JavaScript for scrolling background images
+        let bgImages = ["img/abinaya1.jpg", "img/abinaya2.jpg", "img/abinaya5.jpg","img/abinaya15.jpg","img/abinaya8.jpg"];
+        let currentImageIndex = 0;
+
+        function changeBackgroundImage() {
+            document.querySelector('.header').style.backgroundImage = `url('${bgImages[currentImageIndex]}')`;
+            currentImageIndex = (currentImageIndex + 1) % bgImages.length;
+        }
+
+        // Call the function initially
+        changeBackgroundImage();
+
+        // Change background image every 2 seconds
+        setInterval(changeBackgroundImage, 2000);
+    </script>
+
+    <script>
+      // JavaScript for smooth scrolling
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+          e.preventDefault();
+
+          document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+          });
+        });
+      });
+
+      // JavaScript for scroll-to-top button
+      let scrollToTopBtn = document.querySelector(".up-arrow");
+      let rootElement = document.documentElement;
+
+      function handleScroll() {
+        // Do something on scroll
+        let scrollTotal = rootElement.scrollHeight - rootElement.clientHeight;
+        if ((rootElement.scrollTop / scrollTotal ) > 0.80) {
+          // Show button
+          scrollToTopBtn.classList.add("showBtn");
+        } else {
+          // Hide button
+          scrollToTopBtn.classList.remove("showBtn");
+        }
+      }
+
+      function scrollToTop() {
+        // Scroll to top logic
+        rootElement.scrollTo({
+          top: 0,
+          behavior: "smooth"
+        });
+      }
+      scrollToTopBtn.addEventListener("click", scrollToTop);
+      document.addEventListener("scroll", handleScroll);
+    </script>
+</body>
+</html>

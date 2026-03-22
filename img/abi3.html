@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loading Spinner</title>
+    <!-- Font Awesome CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!-- Your CSS styles -->
+    <style>
+        /* Add your CSS styles here */
+        .buttonload {
+            position: relative;
+        }
+        .buttonload .fa-spinner {
+            display: none;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+        .buttonload.loading .fa-spinner {
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Your HTML content -->
+
+    <button class="buttonload" onclick="loadPage()">
+        <i class="fa fa-spinner fa-spin"></i>Loading
+    </button>
+
+    <script>
+        function loadPage() {
+            // Add the "loading" class to the button to display the spinner
+            document.querySelector('.buttonload').classList.add('loading');
+            
+            // Simulate loading time (replace this with your actual page loading logic)
+            setTimeout(function() {
+                // Remove the "loading" class to hide the spinner
+                document.querySelector('.buttonload').classList.remove('loading');
+                s
+                // After loading, navigate to the new page (replace 'new_page.html' with your desired URL)
+                window.location.href = 'service.html';
+            }, 2000); // 2000 milliseconds (2 seconds) is used here for demonstration, change as needed
+        }
+    </script>
+
+</body>
+</html>

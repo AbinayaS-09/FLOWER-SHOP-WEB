@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blurose Flower Shop - Shopping Cart</title>
+    <!-- Add your CSS styles here -->
+    <style>
+        /* Add CSS styling here */
+      
+        .review {
+            display: flex;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+        .review img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            margin-right: 20px;
+        }
+        .review-info {
+            flex: 1;
+        }
+        .rating {
+            color: gold;
+            font-weight: bold;
+        }
+        .up-arrow {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            font-size: 30px;
+            cursor: pointer;
+        }
+    </style>
+    <style>
+        footer {
+    background-color: #333;
+    color: #fff;
+width:100%;
+  }
+  
+  .container {
+    
+    text-align: center;  
+  
+  
+    margin: 0 auto;
+  }
+  
+  .footer-content {
+    display: center;
+  text-align: center;  
+    justify-content: space-between;
+  }
+  .a {
+  text-decoration: none;
+  font-size: 50px;
+  color: black;
+  text-align: center;
+}
+  .contact-info, .footer-links {
+    flex: 1;
+  }
+  
+  .contact-info h3, .footer-links h3 {
+    margin-bottom: 10px;
+    text-align: center;
+  }
+  
+  .footer-links ul {
+    padding: 0;
+    list-style-type: none;
+    
+  }
+  
+  .footer-links ul li {
+    margin-bottom: 5px;
+  
+  }
+  
+  .footer-links ul li a {
+    color: #fff;
+    text-decoration: none;
+  }
+  
+  .footer-links ul li a:hover {
+    text-decoration: underline;
+  }
+  
+  .copyright {
+    text-align: center;
+    margin-top: 20px;
+  }
+  </style>
+    <style>
+        .center{
+         display: block;
+         margin-left: auto;
+         margin-right: auto;
+         
+       
+        }
+        .image-row {
+               display: flex;
+                justify-content: center;
+               margin-top: 20px;
+        }
+    
+     .image-row img {
+         width: 200px; 
+         height: 200px;/* Adjust image width as needed */
+            margin: 0 10px; /* Adjust spacing between images */
+     }
+     </style>
+    <style>
+        .container {
+            position:relative;
+            text-align: center;
+        }
+        .cart-symbol {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            font-size: 24px;
+            cursor: pointer;
+        }
+        .shopping-cart {
+            margin-top: 50px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+       .place-order-button {
+            border: 2px solid #ff7f50;
+            background-color: transparent;
+            color: #ff7f50;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.3s, color 0.3s;
+            margin-top: 10px; /* Adjust margin as needed */
+    border-radius: 50px;
+        }
+        .place-order-button:hover {
+            background-color: #ff7f50;
+            color: #fff;
+        }
+        .cart-item {
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+        }
+        .cart-item img {
+            width: 80px;
+            height: 80px;
+            margin-right: 10px;
+        }
+        .remove-button {
+            color: red;
+            cursor: pointer;
+            margin-left: 10px;
+        }
+        .cart-item span {
+            margin-right: 10px;
+        }
+        
+            .cancel-order-button {
+    border: 2px solid red;
+    background-color: transparent;
+    color: red;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+    margin-top: 10px; /* Adjust margin as needed */
+    border-radius: 50px; 
+    /* Adjust the value to control the roundness */
+    
+    display: flex;
+    justify-content: space-between;
+    /* Adjust margin as needed */
+
+}
+
+.cancel-order-button:hover {
+    background-color: red;
+    color: #fff;
+}
+
+     
+    </style>
+     <style>
+       
+
+   
+
+        .navbar{
+           
+            padding: 2% 6%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .logo{
+            width: 250px;
+            cursor: pointer;
+        
+        }
+        .navbar ul li{
+            list-style: none;
+            display: inline-block;
+            margin:0 20px;
+            position:relative;
+        }
+        .navbar ul li a{
+            text-decoration: none;
+            color: black;
+            font-size: 13px;
+        }
+        .navbar ul li::after{
+            content:'';
+            height: 3px;
+            width: 0;
+            background: #009688;
+            position: absolute;
+            left: 0;
+            bottom: -10px;
+            transition: 0.5s;
+        
+        }
+        .navbar ul li:hover::after{
+            width:100%;
+        }
+        .container1{
+            width: 100%;
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            
+            color: black;
+        }
+        .container1 h1{
+            font-size: 25px;
+            margin-top: 80px;
+            color:aquamarine;
+            text-align: center;
+        }
+        .container1 p{
+            margin: 20px auto;
+            text-align: center;
+            font-weight: 100;
+            line-height: 25px;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 20px;
+        }
+        
+             </style>
+
+</head>
+<body>
+    <div class="navbar">
+        <a href="index.html">
+    <img src="img/logo.png" class="logo">
+    </a>
+    
+    <ul>
+        <li><a href="index.html" >Home</a></li>
+        <li><a href="service.html" >Service</a></li>
+        <li><a href="about.html">About</a></li>
+        
+        <li><a href="review.html">Review</a></li>
+       
+    
+    </ul>
+    
+    </div>
+    <div class="container">
+        <!-- Shopping cart section -->
+        <div class="shopping-cart">
+            <h1>Shopping Cart</h1>
+            <div id="cartItems">
+                <!-- Cart items will be displayed here -->
+            </div>
+            <p>Total Amount: $<span id="totalAmount"></span></p>
+            <button onclick="placeOrder()" class="place-order-button">Place Order</button>
+            <button onclick="cancelOrder()" class="cancel-order-button">Cancel Order</button>
+        </div>
+        <div class="cart-symbol" onclick="goBack()">←</div>
+    </div>
+   
+    <!-- Add your JavaScript code here -->
+    <script>
+        // Function to display cart items and calculate total amount
+        function updateCart() {
+            let cartItemsContainer = document.getElementById('cartItems');
+            let totalAmountElement = document.getElementById('totalAmount');
+            let totalAmount = 0;
+            cartItemsContainer.innerHTML = ''; // Clear previous cart items
+
+            // Retrieve cart items from local storage
+            let cartItems = JSON.parse(localStorage.getItem('cartItems')) || [];
+            cartItems.forEach((item, index) => {
+                let itemElement = document.createElement('div');
+                itemElement.classList.add('cart-item');
+
+                // Create and append the product image
+                let productImage = document.createElement('img');
+                productImage.src = item.imageUrl; // Set the image source
+                productImage.alt = item.productName; // Set the image alt attribute
+                productImage.width = 80; // Set the width of the image (adjust as needed)
+                productImage.height = 80; // Set the height of the image (adjust as needed)
+                itemElement.appendChild(productImage);
+
+                // Create and append the product name
+                let itemName = document.createElement('span');
+                itemName.textContent = item.productName;
+                itemElement.appendChild(itemName);
+
+                // Create and append the product price
+                let itemPrice = document.createElement('span');
+                itemPrice.textContent = '$' + item.price;
+                itemPrice.style.marginLeft = '10px'; // Add spacing between item name and price
+                itemElement.appendChild(itemPrice);
+
+                // Create and append the quantity control
+                let quantityDisplay = document.createElement('span');
+                quantityDisplay.textContent = 'Quantity: ' + item.quantity;
+                itemElement.appendChild(quantityDisplay);
+
+                cartItemsContainer.appendChild(itemElement);
+                totalAmount += item.price * item.quantity;
+            });
+
+            totalAmountElement.textContent = totalAmount.toFixed(2); // Display total amount with two decimal places
+        }
+// Function to place order
+function placeOrder() {
+    // Add your order placement logic here
+    alert('Your order has been placed!');
+    // Clear all items from the cart after placing order
+    localStorage.removeItem('cartItems');
+    updateCart(); // Update the cart display
+}
+
+// Function to cancel order
+function cancelOrder() {
+    // Remove all items from the cart
+    localStorage.removeItem('cartItems');
+    updateCart(); // Update the cart display
+}
+
+     
+        // Function to navigate back to product page
+        function goBack() {
+            window.history.back();
+        }
+
+        // Initialize the cart when the page loads
+        window.onload = updateCart;
+    </script>
+     <script>
+        // Function to cancel order
+        function cancelOrder() {
+            localStorage.removeItem('cartItems'); // Remove cart items from local storage
+            updateCart(); // Update the cart display
+        }
+    </script>
+
+       <footer>
+        <div class="container">
+          <div class="footer-content">
+            <div class="contact-info">
+              <h3>Contact Us</h3>
+              <p>🏢Shop Add:N0-9,Rich street,KK nagar,Chennai-600 078. <br><br>
+       Land mark:Near famous Tata udupi hotel;<br><br>
+       📞Toll-free-No:3245 5673 8799;<br><br.
+       📱Phone no:9156436 89865; <br><br>
+       📨Email:akflowershop@gmail.com;<br><br>
+       Instagram id:@akflowershop;</p>
+            </div>
+          </div>
+            
+            <div class="app-download">
+              <h3>Download Our App</h3>
+              <div class="app-buttons">
+                <a href="#" class="google-play"><img src="img/googleplay.jpg" width="200px" alt="Google Play"></a>
+                <a href="#" class="app-store"><img src="img/appstore.jpg" width="200px" alt="App Store"></a>
+              </div>
+            </div>
+          </div>
+          <div class="copyright">
+            <p>All rights reserved.&copy;2024 copy right issue.Designed by S Abinaya</p>
+            <p><a href="https://shanthiitsolution.com/">Internship@ShanthiItSolutions</a></p> 
+  <br>
+        
+
+</div>
+</div>
+<br>
+      </footer>    
+  
+      <a href="#" class="up-arrow">&#8593;</a>
+  
+      <script>
+          // Smooth scrolling function for the up arrow
+          document.querySelector('.up-arrow').addEventListener('click', function(e) {
+              e.preventDefault();
+              window.scrollTo({
+                  top: 0,
+                  behavior: 'smooth'
+              });
+          });
+      </script>
+</body>
+</html>
